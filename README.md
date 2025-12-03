@@ -5,35 +5,60 @@
 
 ## 📬 Contact
 
-- [X (Twitter)](https://x.com/exosky12_)
-- 📧 [exosky.dev@gmail.com](mailto:exosky.dev@gmail.com)
+- **X (Twitter)** : https://x.com/exosky12_  
+- **Email** : julesmerienne06@gmail.com  
 
 ---
 
 ## 💼 About Me
 
-I'm a developer with a strong focus on TypeScript, working primarily with AdonisJS, React, and modern web technologies. I build scalable applications with attention to clean architecture, performance, and user experience.
+I’m a developer focused on **full-stack TypeScript and C#**, working with **AdonisJS**, **React**, and the **.NET ecosystem (ASP.NET)**.  
+I build scalable applications with attention to **clean architecture**, **performance**, and **user experience**, using modern tooling such as **containerization**, modular design, and efficient development workflows.
 
 ---
 
 ## 🚀 Selected Projects
 
-| Project          | Description                                                          | Tech Stack               | Link                                                      |
-|------------------|----------------------------------------------------------------------|--------------------------|-----------------------------------------------------------|
-| **Atelier Merienne** | E-commerce & CRM built with AdonisJS + Inertia (React) for artisanal leather goods | AdonisJS, React, Inertia.js | [GitHub](https://github.com/exosky12/ateliermerienne)    |
-| **DuckAndCover**     | Local multiplayer game featuring ducks, built with C# and .NET MAUI | C#, .NET MAUI            | [GitHub](https://github.com/exosky12/DuckAndCover)        |
-| **Monster Clash**    | CLI-based monster battle game written in C for school project       | C, CLI                   | [GitHub](https://github.com/exosky12/Monster-Clash)       |
-
-*More projects pinned on my [GitHub profile](https://github.com/exosky12?tab=repositories&pinned=true).*
+### **[JardinageonsAPI](https://github.com/exosky12/JardinageonsAPI)**
+Robust RESTful API for a gardening application, managing users, plants, and community data.  
+Built with a clean, scalable architecture.  
+**Tech:** C#, ASP.NET Core, PostgreSQL, Docker  
 
 ---
 
-## 🛠️ Tech Stack (main)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![AdonisJS](https://img.shields.io/badge/AdonisJS-220052?style=for-the-badge&logo=adonisjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+### **[julesmerienne.com](https://github.com/exosky12/julesmerienne.com)**
+Full-stack personal portfolio showcasing development and design work.  
+**Tech:** AdonisJS, React, Inertia.js, PostgreSQL  
 
 ---
+
+### **[Atelier Merienne](https://github.com/exosky12/ateliermerienne)**
+Full-stack E-commerce & CRM platform for artisanal leather goods, featuring a custom admin interface.  
+**Tech:** AdonisJS, React, Inertia.js, PostgreSQL  
+
+---
+
+### **[DuckAndCover](https://github.com/exosky12/DuckAndCover)**
+Local multiplayer game featuring ducks, playable on mobile and desktop.  
+**Tech:** C#, .NET MAUI  
+
+---
+
+### **[Monster Clash](https://github.com/exosky12/Monster-Clash)**
+CLI-based monster battle game written in C for a school project, demonstrating core programming concepts.  
+**Tech:** C, CLI  
+
+---
+
+More projects are also available and pinned on my GitHub profile.
+
+---
+
+## 🛠️ Main Tech Stack
+
+- **Languages:** TypeScript, C#, C  
+- **Frontend:** React, Tailwind, Inertia.js  
+- **Backend:** AdonisJS, ASP.NET Core  
+- **Databases:** PostgreSQL  
+- **Tools:** Docker, GitHub Actions, CI/CD  
+- **Architecture:** Clean Architecture, Modular Design, Event-Driven Patterns
