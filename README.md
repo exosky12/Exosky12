@@ -5,7 +5,7 @@
 
 ## 📬 Contact
 
-- **X (Twitter)** : https://x.com/exosky12_  
+- **X (Twitter)** : [Exosky12](https://x.com/exosky12_)
 - **Email** : julesmerienne06@gmail.com  
 
 ---
