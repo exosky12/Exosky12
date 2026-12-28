@@ -16,8 +16,10 @@ I build web applications with TypeScript and C#, connecting thoughtful interface
 
 ## Toolkit
 
-**Frontend** — React, Nuxt, Tailwind CSS, Inertia.js  
-**Backend** — AdonisJS, ASP.NET Core, PostgreSQL  
+**Frontend** — React, Nuxt, Tailwind CSS, Inertia.js
+
+**Backend** — AdonisJS, ASP.NET Core, PostgreSQL
+
 **Delivery** — Git, Docker, GitHub Actions
 
 ## Approach
